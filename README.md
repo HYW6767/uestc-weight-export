@@ -17,9 +17,9 @@
 
 无需安装 Python 环境，直接下载单文件 `.exe` 即可运行：
 
-1. 前往 [Releases 最新版本](https://github.com/HYW6767/uestc-weight-export/releases/latest) 下载 **`选课快照导出工具.exe`**（约 19.5 MB）。
+1. 前往 [Releases 最新版本](https://github.com/HYW6767/uestc-weight-export/releases/latest) 下载 **`uestc-weight-export-v1.0.0.exe`**（约 19.5 MB）。
 2. **先关闭其他浏览器里已打开的教务选课页面**（防止同一学号重复登录互踢）。
-3. 双击运行 `选课快照导出工具.exe`，确认数据来源为「打开浏览器登录教务系统」，点击 **「开始抓取并导出」**。
+3. 双击运行 `uestc-weight-export-v1.0.0.exe`，确认数据来源为「打开浏览器登录教务系统」，点击 **「开始抓取并导出」**。
 4. 在自动弹出的系统默认浏览器窗口中完成统一身份认证登录，工具会自动抓取全部开放轮次、去重并生成 Excel 表格（默认保存在 `.exe` 同级目录的 `exports/` 文件夹中）。
 
 > 无网络或非选课时间也可以选择「演示数据（离线体验）」先查看导出表格效果。
