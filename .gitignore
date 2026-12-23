@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.spec
+exports/
+.browser_profile/
+.session_cache.json
+*.xlsx
+*.csv
+.venv/
+venv/
+.DS_Store
+Thumbs.db
